@@ -51,3 +51,20 @@ After registering:
     # or: Event Viewer > Windows Logs > AD Account Reconciliation
 
 To uninstall: Unregister-ScheduledTask -TaskName Check-ADUsers -Confirm:$false
+
+Secure-WinRM.ps1
+-------------------
+Hardens the local WinRM config: disables unencrypted traffic, Basic auth and
+CredSSP (service and client), disables Digest auth, clears TrustedHosts, sets
+channel binding to Strict, lowers connection/shell limits, and reports who
+can open PowerShell remoting sessions. Only changes settings that differ, so
+it is safe to re-run, and it backs up the old config next to the script.
+Must be run elevated. Always preview first:
+    .\Secure-WinRM.ps1 -WhatIf
+Optional switches:
+    -AllowedIP 10.0.0.0/24,10.0.0.5   limit the WinRM firewall rules to these sources
+    -HttpsOnly [-CertThumbprint <t>]  HTTPS (5986) listener only; self-signed cert if none given
+    -DisableWinRM                     shut WinRM off entirely (listeners, firewall, service)
+Warning: anything logging in over Basic auth or unencrypted HTTP (some
+scoring engines) will break. Keep a console/RDP session open on first run.
+Docs: Get-Help ./Secure-WinRM.ps1 -Full
