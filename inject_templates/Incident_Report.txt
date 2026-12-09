@@ -1,0 +1,72 @@
+INCIDENT REPORT
+
+Team: ____  
+Severity: Low / Med / High / Crit     Status: Open / Contained / Closed
+
+1. SUMMARY (2-3 sentences: what, where, when, current state)
+------------------------------------------------------------
+
+
+2. DETECTION & ANALYSIS (NIST Phase 2)
+------------------------------------------------------------
+Incident Type: [ ] Malware  [ ] Unauth Access  [ ] Priv Esc
+               [ ] Data Exfil  [ ] Web Compromise  [ ] DoS  [ ] Other: ____
+
+Detection Source: [ ] Security Onion  [ ] Sysmon/Event Log
+                  [ ] IDS/SIEM  [ ] User/White Team  [ ] Other: ____
+
+Affected Hosts/IPs:
+Affected Accounts:
+Affected Services:
+
+Timeline (UTC):
+  __:__  Detected
+  __:__  Confirmed malicious
+  __:__  Contained
+  __:__  Eradicated / Recovered
+
+IOCs
+  IPs/Domains:
+  Hashes/Files/Processes:
+  Accounts:
+
+Findings (what happened, attack vector, root cause if known):
+
+Evidence (log paths, screenshots, PCAP, commands run):
+
+
+3. CONTAINMENT (NIST Phase 3)
+------------------------------------------------------------
+Actions Taken (e.g., isolated host, blocked IP, reset creds):
+Time:              By:
+Effective?  [ ] Yes  [ ] Partial  [ ] No
+
+
+4. ERADICATION
+------------------------------------------------------------
+[ ] Malware removed   [ ] Accounts disabled/reset
+[ ] Persistence removed (tasks, services, keys, cron, SSH keys)
+[ ] Vulnerability patched / misconfig fixed
+Details:
+
+
+5. RECOVERY
+------------------------------------------------------------
+Systems/Services Restored:
+Validation (service up, scan clean, logs reviewed):
+Added Monitoring:
+Recovery Time (UTC):
+
+
+6. IMPACT
+------------------------------------------------------------
+Confidentiality: L / M / H    Integrity: L / M / H    Availability: L / M / H
+Downtime:          Data Exposed:
+
+
+7. POST-INCIDENT (NIST Phase 4)
+------------------------------------------------------------
+Lessons Learned (worked / didn't):
+Recommendations (1-3, prevention or detection gaps):
+Disposition: [ ] Closed  [ ] Monitoring  [ ] Reopened
+Approved By:            Closed (UTC):
