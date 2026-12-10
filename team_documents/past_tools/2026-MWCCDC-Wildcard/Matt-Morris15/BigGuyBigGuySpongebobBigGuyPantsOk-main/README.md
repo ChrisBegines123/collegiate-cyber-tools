@@ -1,2 +1,0 @@
-# BigGuyBigGuySpongebobBigGuyPantsOk
-HEHEHE
