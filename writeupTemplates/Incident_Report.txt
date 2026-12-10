@@ -1,216 +1,72 @@
 INCIDENT REPORT
 
-Reported By:
-Incident Lead:
-Severity:
-Status:
+Team: ____  
+Severity: Low / Med / High / Crit     Status: Open / Contained / Closed
 
-
-1. EXECUTIVE SUMMARY
+1. SUMMARY (2-3 sentences: what, where, when, current state)
 ------------------------------------------------------------
 
-Provide a high-level summary of the incident.
 
-Example:
-On 05 NOV 2026, suspicious PowerShell activity was
-identified on WIN-SRV01. Investigation determined
-that an unauthorized user executed a credential
-harvesting script using a compromised account.
-
-
-2. INCIDENT DETAILS
+2. DETECTION & ANALYSIS (NIST Phase 2)
 ------------------------------------------------------------
+Incident Type: [ ] Malware  [ ] Unauth Access  [ ] Priv Esc
+               [ ] Data Exfil  [ ] Web Compromise  [ ] DoS  [ ] Other: ____
 
-Incident Type:
+Detection Source: [ ] Security Onion  [ ] Sysmon/Event Log
+                  [ ] IDS/SIEM  [ ] User/White Team  [ ] Other: ____
 
-Examples:
-- Malware
-- Unauthorized Access
-- Privilege Escalation
-- Data Exfiltration
-- Web Compromise
-- Denial of Service
-
-Affected Systems:
-
-Affected Users:
-
+Affected Hosts/IPs:
+Affected Accounts:
 Affected Services:
 
+Timeline (UTC):
+  __:__  Detected
+  __:__  Confirmed malicious
+  __:__  Contained
+  __:__  Eradicated / Recovered
 
-3. TIMELINE
+IOCs
+  IPs/Domains:
+  Hashes/Files/Processes:
+  Accounts:
+
+Findings (what happened, attack vector, root cause if known):
+
+Evidence (log paths, screenshots, PCAP, commands run):
+
+
+3. CONTAINMENT (NIST Phase 3)
 ------------------------------------------------------------
-
-Time (UTC) | Event Description
-----------------------------------------------
-
-YYYY-MM-DD HH:MM:
-Initial Alert Received
-
-YYYY-MM-DD HH:MM:
-Investigation Started
-
-YYYY-MM-DD HH:MM:
-Malicious Activity Confirmed
-
-YYYY-MM-DD HH:MM:
-Containment Performed
-
-YYYY-MM-DD HH:MM:
-Recovery Complete
+Actions Taken (e.g., isolated host, blocked IP, reset creds):
+Time:              By:
+Effective?  [ ] Yes  [ ] Partial  [ ] No
 
 
-4. DETECTION
+4. ERADICATION
 ------------------------------------------------------------
-
-Detection Source:
-
-Examples:
-- Security Onion
-- Sysmon
-- Windows Event Log
-- IDS Alert
-- User Report
-- SIEM Alert
-
-Alert Details:
-
-Relevant Logs:
-
-Indicators of Compromise (IOCs):
-
-IPs:
-
-Domains:
-
-File Hashes:
-
-Process Names:
-
-User Accounts:
-
-
-5. ANALYSIS
-------------------------------------------------------------
-
-Summary of Findings:
-
-Evidence Collected:
-
-Commands Executed:
-
-Log Sources Reviewed:
-
-Root Cause:
-
-Attack Vector:
-
-
-6. CONTAINMENT
-------------------------------------------------------------
-
-Actions Taken:
-
-Date/Time:
-
-Responsible Person:
-
-Effectiveness:
-
-
-7. ERADICATION
-------------------------------------------------------------
-
-Malware Removed:
-[ ] Yes
-[ ] No
-
-Accounts Disabled:
-[ ] Yes
-[ ] No
-
-Persistence Removed:
-[ ] Yes
-[ ] No
-
+[ ] Malware removed   [ ] Accounts disabled/reset
+[ ] Persistence removed (tasks, services, keys, cron, SSH keys)
+[ ] Vulnerability patched / misconfig fixed
 Details:
 
 
-8. RECOVERY
+5. RECOVERY
 ------------------------------------------------------------
-
-Systems Restored:
-
-Validation Performed:
-
-Monitoring Added:
-
-Recovery Completion Time:
+Systems/Services Restored:
+Validation (service up, scan clean, logs reviewed):
+Added Monitoring:
+Recovery Time (UTC):
 
 
-9. IMPACT ASSESSMENT
+6. IMPACT
 ------------------------------------------------------------
-
-Confidentiality Impact:
-Low / Medium / High
-
-Integrity Impact:
-Low / Medium / High
-
-Availability Impact:
-Low / Medium / High
-
-Business Impact:
-
-Estimated Downtime:
-
-Data Exposure:
+Confidentiality: L / M / H    Integrity: L / M / H    Availability: L / M / H
+Downtime:          Data Exposed:
 
 
-10. LESSONS LEARNED
+7. POST-INCIDENT (NIST Phase 4)
 ------------------------------------------------------------
-
-What Worked Well:
-
-Challenges Encountered:
-
-Process Improvements:
-
-Technical Improvements:
-
-
-11. RECOMMENDATIONS
-------------------------------------------------------------
-
-Recommendation 1:
-
-Recommendation 2:
-
-Recommendation 3:
-
-
-12. EVIDENCE
-------------------------------------------------------------
-
-Screenshots:
-
-Log Excerpts:
-
-Hashes:
-
-PCAP Files:
-
-Other Artifacts:
-
-
-13. FINAL DISPOSITION
-------------------------------------------------------------
-
-Incident Status:
-[ ] Closed
-[ ] Monitoring
-[ ] Reopened
-
-Closure Date:
-
-Approved By:
+Lessons Learned (worked / didn't):
+Recommendations (1-3, prevention or detection gaps):
+Disposition: [ ] Closed  [ ] Monitoring  [ ] Reopened
+Approved By:            Closed (UTC):
