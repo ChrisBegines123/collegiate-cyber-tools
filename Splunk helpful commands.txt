@@ -1,0 +1,40 @@
+systemctl status splunk-ping splunk-chrony splunk-mgmt splunk-ssh splunk-query
+- Checks the five services, says whether they are active inactive or failed.
+systemctl is-active splunk-ping splunk-chrony splunk-mgmt splunk-ssh splunk-query
+- Returns only the service status
+systemctl --failed
+- lists all services that systemd says failed
+watch -n 2 'systemctl is-active splunk-ping splunk-chrony splunk-mgmt splunk-ssh splunk-query'
+- continuously runs the check ever 2 seconds
+journalctl -u splunk-ping -n 50
+- Checks the most recent 50 longs for the service
+ss -tulpn | grep splunk
+- Shows listening ports
+systemctl is-enabled splunk-ping
+- Checks if service is enabled
+systemctl enable splunk-ping
+- enables service
+1. systemctl status SERVICE
+2. journalctl -u SERVICE -n 100
+3. systemctl restart SERVICE
+4. systemctl is-active SERVICE
+- Used when service goes down
+
+sudo systemctl stop splunk-ping
+sudo systemctl start splunk-ping
+- Used together when a service hangs
+
+sudo systemctl reload splunk-ping
+- Reloads service without fully restarting inactive
+systemctl status splunk-ping
+- Look for can-reload
+
+pgrep -af splunk
+- shwos pid and file location
+
+kill PID
+- kills gracefully
+kill -9 PID
+- forces kill -> last resort
+systemctl start splunk-ping
+- starts after kill
